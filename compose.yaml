@@ -1,0 +1,7 @@
+services:
+  api:
+    build: ./app
+    container_name: python-matlab
+    restart: unless-stopped
+    ports:
+      - "5001:5000"
